@@ -1,0 +1,1002 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#Principal{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 15% 76%   9%;
+    grid-template-areas: "header" "main"  "footer";
+}
+
+
+
+
+/* Primera parte */
+
+header{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr 1fr 0.5fr;
+    grid-template-rows: 0.5fr 1fr 1.5fr 1fr;
+    height: 82dvh;
+    background-image: url(../assets/Layer_34.png);
+    background-size: cover;
+    background-position: center;
+    background-color: #393a52;
+    background-blend-mode: multiply;
+}
+
+.boton-hamburguesa{
+    display: none;
+}
+ .menu{
+    display: flex;
+    justify-content: center;
+    padding-top: 3%;
+    gap: 18%;
+    border-bottom: 2px solid #898888; 
+    width: 95%;
+} 
+
+.menu2{
+    display: none;
+}
+.label-hamburguesa{
+    display: none;
+}
+.cerrar{
+    display: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    padding-left: 8%;
+}
+.a2{
+    grid-column: 2 / 4;
+    grid-row: 1 / 2;
+}
+
+nav {
+width: 60%;
+}
+
+.parte{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    font-size: 25px;
+    padding-top: 8%;
+    
+}
+
+.a3{
+    grid-column: 2 /4;
+    grid-row: 2 / 4;
+}
+
+.texto{
+    text-align: center;
+    color: white;
+    line-height: 1.6;
+    font-size: 21px;
+}
+
+.boton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15%;
+}
+
+.boton2{
+    padding: 1% 5%;
+    background-color: #e84546;
+}
+
+.a5{
+    grid-column: 2 /4;
+    grid-row: 4 /5;
+}
+
+/* Segunda parte */
+
+#SegundaParte{
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 0.5fr  0.5fr;
+    grid-template-rows: 1fr 1fr ;
+    height: 70dvh;
+}
+
+.Sparte{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+    gap: 6%;
+}
+
+.imagen{
+    width: 50px;
+}
+
+.imagen2{
+    width: 32px;
+}
+
+h2{
+    font-size: 10px;
+    padding-top: 5%;
+}
+.texto2{
+    font-size:13px ;
+}
+.S1{
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+}
+
+.S2{
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+}
+
+.S3{
+    grid-column: 4 /5;
+    grid-row: 1 / 2 ;
+}
+
+.S4{
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+.S5{
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+}
+
+.S6 {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+}
+
+/* Tercera parte */
+#TerceraParte{
+    display: grid;
+    grid-template-columns: repeat(4 ,1fr);
+    grid-template-rows: 1fr 1fr;
+    height: 100vh;
+    gap: 0.2%;
+    grid-template-areas: "imagen3 imagen4 imagen5 imagen6" 
+                         "imagen7 imagen8 imagen9 imagen10";
+    padding-top: 7%;
+
+}
+
+#TerceraParte > div {
+    position: relative; /* para que el overlay se ubique dentro de cada imagen */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+    opacity: 1;
+}
+.hola {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(107, 210, 223, 0.6); /* rojo semitransparente */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0; /* oculto por defecto */
+    transition: opacity 0.4s ease;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+#TerceraParte > div:hover .hola {
+    opacity: 1;
+}
+
+
+
+
+.imagen3{
+    grid-area: imagen3;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/bbiblioteca.png);
+}
+
+.imagen4{
+    grid-area: imagen4;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/cafe.png);
+}
+.imagen5{
+    grid-area: imagen5;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/carne.png);
+}
+.imagen6{
+    grid-area: imagen6;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/dados.png);
+}
+.imagen7{
+    grid-area: imagen7;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/desayuno.png);
+}
+.imagen8{
+    grid-area: imagen8;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/libro.png);
+}
+.imagen9{
+    grid-area: imagen9;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/libro2.png);
+}
+.imagen10{
+    grid-area: imagen10;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../assets/numero.png);
+}
+
+/* Cuarta parte */
+
+#CuartaParte{
+    display: grid;
+    grid-template-columns: 0.5fr repeat(4 , 1fr) 0.5fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    height: 100dvh;
+}
+
+.rojo{
+    color: #e84546;
+}
+
+.C1{
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+
+}
+
+.C2{
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+}
+.C3{
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+}
+.C4{
+    grid-column: 5 / 6;
+    grid-row: 2 / 3;
+}
+
+.C1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 90%;
+}
+
+.C5{
+   border: 1px solid #c8c9cb;
+   padding: 4%;
+}
+.C6{
+   border: 1px solid #c8c9cb;
+   padding: 4.6%;
+   /* width: 5%; */
+}
+.C7{
+   border: 1px solid #c8c9cb;
+   padding: 4.2%;
+}
+
+.C2{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 90%;
+}
+.C3{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 90%;
+}
+.C4{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 90%;
+}
+.caja p{
+    padding-top: 9%;
+    padding-bottom: 5%;
+}
+
+.a21{
+    padding-left: 0;
+}
+
+/* Quinta parte */
+
+#QuintaParte{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    grid-template-rows: 1fr;
+    height: 67dvh;
+}
+
+.imagen12{
+    background-image: url(../assets/Layer\ 19.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box{
+    
+    /* margin: 25% auto 0; */
+    overflow: hidden;
+}
+
+.box ul{
+    display: flex;
+    padding: 0;
+    width: 400%;
+    animation: slide 15s infinite alternate ease-in-out;
+}
+
+.box li {
+    
+    width: 100%;
+    list-style: none;
+    position: relative;
+}
+
+.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    position: absolute; 
+    text-align: center; 
+    padding: 0 238px; 
+    top: 164px;
+    color: white;
+    background: black;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.box2 p {
+    font-size: 135%;
+    margin-bottom: 15px;
+}
+
+.box img{
+    height: 67dvh;
+    width: 100%;
+}
+
+@keyframes slide{
+    0% {
+        margin-left: 0;
+    }
+     20% {
+        margin-left: 0;
+    }
+
+     25% {
+        margin-left: -100%;
+    }
+      45% {
+        margin-left: -100%;
+    }
+
+        50% {
+        margin-left: -200%;
+    }
+      70% {
+        margin-left: -200%;
+    }
+
+        75% {
+        margin-left: -300%;
+    }
+      100% {
+        margin-left: -300%;
+    }
+}
+
+/* Sexta Parte */
+
+#SextaParte{
+    display: grid;
+    grid-template-columns:0.5fr 1fr 1fr 0.5fr;
+    grid-template-rows: 0.5fr 1fr 1fr 0.5fr;
+    height: 36dvh;
+}
+
+.P1{
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding-top: 4%;
+}
+.P2{
+    grid-column: 2 / 4;
+    grid-row: 3 / 4;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+h4{
+    font-size: 145%;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+}
+
+.letra p{
+    font-size: 90%;
+    padding-left: 18%;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+.letra2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3%;
+}
+
+.boton3{
+    padding: 1% 5%;
+    background-color: #e84546;
+}
+
+/* Parte Final */
+
+#Final{
+    display: grid;
+    grid-template-columns: 0.5fr repeat(3 , 1fr) 0.5fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    height: 32dvh;
+    background-color: #393a52;
+}
+
+
+
+.Fox{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 6%;
+    padding-bottom: 12%;
+}
+
+.Fox2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 6%;
+    padding-bottom: 12%;
+}
+
+.redes1{
+    border: 2px solid #ffffff;
+    padding: 50%;
+    /* width: 35px;   */
+}
+.redes{
+    border: 2px solid #ffffff;
+    padding: 32%;
+    /* width: 35px;   */
+}
+
+.Fox3{
+    display: flex;
+    justify-content: center;
+    gap: 43%;
+    margin-right: 5%;
+    margin-top: 5%;
+}
+
+.Fox p{
+    line-height: 1.6;
+    text-align: center;
+    color: #898888;
+    font-family: 'Poppins', sans-serif;
+    font-size: 71%;
+    font-style: italic;
+}
+
+
+h5{
+    margin-bottom: 2%;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.F1{
+    grid-column:2 / 3;
+    grid-row: 2 / 3;
+}
+
+.F2{
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+}
+
+.F3{
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+}
+
+#Final2{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr 0.5fr;
+    grid-template-rows: 0.2fr 1fr 0.2fr;
+    background-color: rgb(49,52 ,85);
+}
+
+.Fox4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Fox4 p{
+    text-align: center;
+    padding-top: 4%;
+    color: #898888;
+    font-family: 'Poppins', sans-serif;
+    font-style: italic;
+    font-size: 86%
+}
+
+.Fox4 p span{
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-style: italic;
+    font-size: 100%
+}
+.F4{
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+@media(max-width: 1279px){
+
+    /* Primera parte */
+    header{
+        height: 60dvh;
+    }
+    .parte{
+        font-size: 21px;
+        padding-top: 10%;
+    }
+    a{
+        font-size: 10px;
+        padding-left: 3%;
+    }
+    .texto{
+        font-size: 17px;
+    }
+    .boton{
+        margin-bottom: 8%;
+    }
+
+    /* Segunda parte */
+
+    #SegundaParte{
+        gap: 3%
+    }
+    .Sparte{
+        justify-content: center;
+    }
+    .texto2 {
+        font-size: 10px;
+        text-align: justify;
+    }
+
+    /* tercera parte */
+
+    #TerceraParte{
+        padding-top: 0;
+    }
+
+    /* Cuarta parte */
+
+    #CuartaParte{
+        gap: 3%;
+    }
+    .imagen11{
+        width: 200px;
+    }
+    .C1 .C2 .C3 .C4 {
+        text-align: justify;
+    }
+
+    /* Quinta Parte */
+
+    #QuintaParte{
+        height: 41dvh;
+    }
+    .box img{
+        height: 41dvh;
+    }
+    .box2{
+        padding: 0 119px;
+        top: 106px;
+    }
+
+}
+
+@media(max-width: 920px){
+
+    #Principal{
+        grid-template-rows: 14% 79% 9%;
+    }
+    /* Primera parte */
+    header {
+        height: 53dvh;
+    }
+    .menu{
+        gap: 7%;
+    }
+    a {
+        font-size: 8px;
+        padding-left: 2%;
+    }
+    .parte {
+        font-size: 17px;
+    }
+    .texto {
+        font-size: 14px;
+    }
+
+    /* Tercera parte */
+    #TerceraParte{
+        height: 70vh;
+    }
+    
+    /* Cuarta parte */
+
+    #CuartaParte{
+        height: 77dvh;
+    }
+    .imagen11 {
+        width: 139px;
+    }
+    .C1 {
+        font-size: 70%;
+    }
+    .C2 {
+        font-size: 70%;
+    }
+    .C3 {
+        font-size: 70%;
+    }
+    .C4 {
+        font-size: 70%;
+    }
+
+    /* Quinta parte */
+    
+    #QuintaParte {
+        height: 33dvh;
+    }
+    .box2 {
+        padding: 0 70px;
+        top: 76px;
+    }
+
+    .box2 p {
+    font-size: 110%;
+}
+
+    /* Sexta Parte */
+
+    h4{
+        font-size: 136%;
+        padding-bottom: 3%;
+    }
+    #SextaParte{
+        height: 26dvh;
+    }
+    .letra p{
+        padding-bottom: 5%;
+    }
+    .Fox p{
+        font-size: 52%;
+    }
+    .P1{
+        padding-top: 19%;
+    }
+
+    /* Final */
+    #Final{
+        height: 26dvh;
+    }
+}
+
+@media  screen and (max-width:768px) {
+    #Principal {
+        grid-template-rows: 5% 88% 9%;
+    }
+    
+    /* Primera parte */
+    header {
+        height: 40dvh;
+    }
+    .boton-hamburguesa{
+        display: block;
+        background-color: transparent;
+        color: #e84546;
+        margin-bottom: 2%;
+    }
+   
+   .cerrar{
+  
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.6rem;
+        background-color: #e84546;
+   }
+    
+    .nav{
+
+         opacity: 0;
+        visibility: hidden;
+
+        display: flex;
+        flex-direction: column;
+        /* align-items: center; */
+        padding: 0.4rem;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 60%;
+        width: 30%;
+
+        background-color: #393a52;
+    }
+
+    .nav.visible{
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .nav a {
+        padding: 0.3rem;
+        font-size: medium;
+        font-family: 'Poppins', sans-serif;
+        font-weight: 700;
+    }
+    .menu {
+        gap: 31%;
+    } 
+    .parte {
+        font-size: 11px;
+    }
+    .texto {
+        font-size: 10px;
+    }
+
+    /* Segunda parte */
+    
+    #SegundaParte{
+        height: 100dvh;
+        grid-template-columns: 0.5fr 1fr 0.5fr;
+        grid-template-rows: repeat(6, 1fr);
+    }
+    .S1{
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+    }
+    .S2{
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+    }
+    .S3{
+        grid-column: 2 / 3;
+        grid-row: 3/4;
+    }
+    .S4{
+        grid-column: 2 / 3;
+        grid-row: 4/5;
+    }
+    .S5{
+        grid-column: 2 / 3;
+        grid-row: 5/6;
+    }
+    .S6{
+        grid-column: 2 / 3;
+        grid-row: 6 / 7;
+    }
+
+    /* Tercera Parte */
+    #TerceraParte {
+        padding-top: 5%;
+        height: 257vh;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(8, 1fr);
+         grid-template-areas: "imagen3"" imagen4"" imagen5"" imagen6" 
+                         "imagen7"" imagen8"" imagen9"" imagen10";
+    }
+
+    /* Cuarta parte */
+    #CuartaParte {
+        height: 344dvh;
+        grid-template-columns: 0.5fr 1fr 0.5fr;
+        grid-template-rows: repeat(4, 1fr);
+    }
+    .imagen11 {
+        padding-top: 20%;
+        width: 192px;
+    }
+    .C1 {
+        font-size: 100%;
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+    }
+    .C2 {
+        font-size: 100%;
+        grid-column: 2 / 3 ;
+        grid-row: 2 / 3;
+    }
+    .C3 {
+        font-size: 100%;
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+    }
+    .C4 {
+        font-size: 100%;
+        grid-column: 2 / 3;
+        grid-row:4 / 5 ;
+    }
+
+    /* Quinta Parte */
+    #QuintaParte {
+        height: 77dvh;
+        grid-template-columns:  1fr ;
+        grid-template-rows: 1fr 1fr;
+    }
+    .i2{
+        grid-row: 1 / 2;
+    }
+    .b2{
+        grid-row: 2 / 3;
+    }
+    .box img {
+        height: 31dvh;
+    }
+    .box2 {
+        top: 85px;
+        padding: 0 191px;
+    }
+    .box2 p {
+        font-size: 70%;
+    }
+    /* Sexta Parte */
+    h4 {
+        font-size: 87%;
+        padding-bottom: 4%;
+    }
+
+    /* Final */
+    #Final{
+        grid-template-columns: 0.5fr 1fr 0.5fr;
+        height: 73dvh;
+    }
+    .Fox p {
+        font-size: 100%;
+    }
+    .F1{
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+    }
+    .F2{
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+    }
+    .F3{
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+    }
+}
+
+@media(max-width: 480px){
+
+    #Principal {
+        grid-template-rows: 4% 88% 9%;
+    }
+    /* Primera Parte */
+
+    .nav{
+        bottom: 72%;
+    }
+    .nav a {
+        padding: 0.3rem;
+        font-size: 6px;
+    }
+    .cerrar{
+        padding: 0;
+    }
+    header {
+        height: 28dvh;
+    }
+    .menu {
+        gap: 34%;
+    }
+    .L2{
+        width: 100px;
+        padding-top: 10%;
+    }
+    .MH{
+        width: 25px;
+        height: 23px;
+    }
+    .parte {
+        font-size: 8px;
+    }
+    .texto {
+        font-size: 6px;
+    }
+
+    /* Segunda Parte */
+    #SegundaParte{
+        height: 127dvh;
+    }
+
+    /* Quinta parte */
+    #QuintaParte {
+        height: 54dvh;
+    }
+    .box2 {
+        top: 62px;
+        padding: 0 123px;
+    }
+    /* Final */
+    
+    .Fox p {
+        font-size: 81%;
+    }
+
+    .Fox4 p {
+        font-size: 68%;
+    }
+}

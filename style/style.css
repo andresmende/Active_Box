@@ -985,6 +985,10 @@ h5{
     #CuartaParte{
         height: 351dvh;
     }
+    /* Cuarta parte */
+    #CuartaParte {
+        gap: 0%;
+    }
 
     /* Quinta parte */
     #QuintaParte {

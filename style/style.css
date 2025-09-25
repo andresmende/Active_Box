@@ -950,8 +950,8 @@ h5{
         bottom: 72%;
     }
     .nav a {
-        padding: 0.3rem;
-        font-size: 6px;
+        padding: 0.4rem;
+        font-size: 8px;
     }
     .cerrar{
         padding: 0;
@@ -992,6 +992,9 @@ h5{
     }
     /* Final */
     
+    #Final{
+        height: 75dvh;
+    }
     .Fox p {
         font-size: 81%;
     }
